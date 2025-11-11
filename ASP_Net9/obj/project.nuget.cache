@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "AwU+tP7jHa8=",
+  "success": true,
+  "projectFilePath": "D:\\dev\\ASP_Net9\\ASP_Net9\\ASP_Net9.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\franklin.gomes\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\franklin.gomes\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\franklin.gomes\\.nuget\\packages\\redoc.aspnetcore\\1.0.0\\redoc.aspnetcore.1.0.0.nupkg.sha512",
+    "C:\\Users\\franklin.gomes\\.nuget\\packages\\scalar.aspnetcore\\2.10.3\\scalar.aspnetcore.2.10.3.nupkg.sha512",
+    "C:\\Users\\franklin.gomes\\.nuget\\packages\\scalar.aspnetcore.microsoft\\2.10.3\\scalar.aspnetcore.microsoft.2.10.3.nupkg.sha512",
+    "C:\\Users\\franklin.gomes\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\9.0.6\\swashbuckle.aspnetcore.swaggerui.9.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
